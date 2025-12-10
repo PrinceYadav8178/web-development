@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Product Grid</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #f5f5f5;
+padding: 20px;
+}
+h2 {
+text-align: center;
+margin-bottom: 20px;
+}
+/* Product grid */
+.grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr); /* 4 columns for large screens */
+gap: 20px;
+}
+/* Product card */
+.card {
+background: #fff;
+border-radius: 8px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+padding: 16px;
+text-align: center;
+}
+.card img {
+width: 100%;
+height: 150px;
+object-fit: cover;
+border-radius: 6px;
+margin-bottom: 10px;
+}
+.card h3 {
+font-size: 18px;
+margin: 8px 0;
+}
+.card p {
+font-size: 14px;
+color: #555;
+margin: 4px 0;
+}
+.price {
+font-weight: bold;
+color: #007bff;
+}
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+.grid {
+grid-template-columns: repeat(2, 1fr); /* 2 columns for tablets */
+}
+}
+@media (max-width: 600px) {
+.grid {
+grid-template-columns: 1fr; /* 1 column for mobile */
+}
+}
+</style>
+</head>
+<body>
+<h2>Responsive Product Grid</h2>
+Output:
+ On desktop: 4 product cards per row.
+<div class="grid">
+<div class="card">
+<img src="https://via.placeholder.com/200x150" alt="Product 1">
+<h3>Product 1</h3>
+<p>High-quality item with great features.</p>
+<p class="price">₹499</p>
+</div>
+<div class="card">
+<img src="https://www.bing.com/images/search?view=detailV2&ccid=HTPCXU0T&id=15A5F3E9340BDD07502FC185F3AA539DBD8B54DE&thid=OIP.HTPCXU0TOFrfyfqdBkHXsAHaFE&mediaurl=https%3a%2f%2fstatic.vecteezy.com%2fsystem%2fresources%2fpreviews%2f022%2f255%2f712%2fnon_2x%2fbeautiful-shoes-generative-ai-free-photo.jpg&exph=980&expw=1433&q=shoes+images+jpg&FORM=IRPRST&ck=3ED46FE1ACE6EC0C48249593B63EA172&selectedIndex=2&itb=0" alt="Product 2">
+
+<h3>Product 2</h3>
+<p>Durable and stylish for daily use.</p>
+<p class="price">₹599</p>
+</div>
+<div class="card">
+<img src="https://www.bing.com/images/search?view=detailV2&ccid=29GW%2bJI1&id=18E6E6B0F2AE8764F8378F41977F78B484C79C31&thid=OIP.29GW-JI1dW2mvtNrl0S1CwHaE5&mediaurl=https%3a%2f%2fimages.pexels.com%2fphotos%2f90946%2fpexels-photo-90946.jpeg%3fcs%3dsrgb%26dl%3dpexels-madebymath-90946.jpg%26fm%3djpg&exph=2857&expw=4314&q=product+image&FORM=IRPRST&ck=D3E17C8EC144E88C814113713C1DB92A&selectedIndex=5&itb=0" alt="Product 3">
+<h3>Product 3</h3>
+<p>Lightweight and comfortable.</p>
+<p class="price">₹299</p>
+</div>
+<div class="card">
+<img src="https://www.bing.com/images/search?view=detailV2&ccid=v4mbTq6Q&id=0B3F374584EDB0527A18C10859B05B39C4979485&thid=OIP.v4mbTq6Q_8qVN5MYI8XOEgHaFG&mediaurl=https%3a%2f%2fimages.pexels.com%2fphotos%2f8268989%2fpexels-photo-8268989.jpeg%3fcs%3dsrgb%26dl%3dpexels-perfect-lens-8268989.jpg%26fm%3djpg&exph=2566&expw=3729&q=product+image&FORM=IRPRST&ck=38A6FA4546B66F3756D264319B77FDF7&selectedIndex=29&itb=0" alt="Product 4">
+<h3>Product 4</h3>
+<p>Trendy design with premium quality.</p>
+<p class="price">₹9999</p>
+</div>
+</div>
+</body>
+</html>
