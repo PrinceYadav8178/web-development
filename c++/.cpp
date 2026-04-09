@@ -1,17 +1,14 @@
-#include<bits/stdc++.h>
+#include<iostream>
 using namespace std;
-//int main(){
-//     char a[100];
 
-//     cin.getline(a,10);
-//     cout<<a;
-    
-// }
+double sum(double a, double b){
+    double s = a + b;
+    return s;
+
+}
 
 int main(){
-    char a[100];
-    cin.getline(a,100);
-    cout<<a;
-    int x=strlen(a);
-    cout<<x;
+    cout<<sum(10.876, 7.9876);
+
+    return 0;
 }

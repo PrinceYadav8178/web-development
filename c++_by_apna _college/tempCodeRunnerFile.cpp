@@ -1,0 +1,1 @@
+    vector<int> vec(3, 0);

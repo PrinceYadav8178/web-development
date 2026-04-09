@@ -1,11 +1,11 @@
-//size of array
-//include<iostream>
+// //size of array
+// #include<iostream>
 // using namespace std;
 // int main(){
 //     int array[] = {3,4,5,6,7};
 
-//     // cout<<sizeof(array)<<endl;
-//     // cout<<sizeof(array)/sizeof(array[0])<<endl;
+//     cout<<sizeof(array)<<endl;
+//     cout<<sizeof(array)/sizeof(array[0])<<endl;
 
 //     int size = sizeof(array)/sizeof(array[0]);
 
